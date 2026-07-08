@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Афродита | Салон красоты в Саратове</title>
+    <meta name="description" content="Салон красоты Афродита в Саратове: стрижки, окрашивание, маникюр, уходы, бронирование онлайн и поддержка.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Афродита">
+        <img src="assets/logo-afrodita.svg" alt="Афродита">
+      </a>
+      <nav class="main-nav" aria-label="Главная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#masters">Мастера</a>
+        <a href="#booking">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-action" href="#booking">Записаться</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Салон красоты Афродита">
+        <div class="hero__content">
+          <p class="eyebrow">Саратов, центр города</p>
+          <h1>Афродита</h1>
+          <p class="lead">Салон красоты для аккуратного образа, ухоженных волос, идеального маникюра и спокойного сервиса без суеты.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#booking">Забронировать время</a>
+            <a class="button button--ghost" href="#support">Онлайн поддержка</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" aria-label="Преимущества">
+        <div>
+          <span class="metric">12+</span>
+          <p>направлений красоты и ухода</p>
+        </div>
+        <div>
+          <span class="metric">09:00-21:00</span>
+          <p>ежедневно, по предварительной записи</p>
+        </div>
+        <div>
+          <span class="metric">Онлайн</span>
+          <p>поддержка помогает выбрать услугу и мастера</p>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section-heading">
+          <p class="eyebrow">Услуги</p>
+          <h2>Все для образа в одном месте</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <h3>Волосы</h3>
+            <p>Стрижки, укладки, окрашивание, тонирование, уходовые процедуры.</p>
+            <span>от 1 200 ₽</span>
+          </article>
+          <article class="service-card">
+            <h3>Маникюр</h3>
+            <p>Классический и аппаратный маникюр, покрытие, дизайн, укрепление.</p>
+            <span>от 1 000 ₽</span>
+          </article>
+          <article class="service-card">
+            <h3>Брови и ресницы</h3>
+            <p>Коррекция, окрашивание, ламинирование, естественное оформление.</p>
+            <span>от 700 ₽</span>
+          </article>
+          <article class="service-card">
+            <h3>Уход за лицом</h3>
+            <p>Экспресс-уходы, чистка, маски и процедуры для свежего тона кожи.</p>
+            <span>от 1 500 ₽</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section masters" id="masters">
+        <div class="section-heading">
+          <p class="eyebrow">Команда</p>
+          <h2>Мастера Афродиты</h2>
+        </div>
+        <div class="master-list">
+          <article>
+            <strong>Елена</strong>
+            <span>стилист-колорист</span>
+          </article>
+          <article>
+            <strong>Мария</strong>
+            <span>nail-мастер</span>
+          </article>
+          <article>
+            <strong>Анна</strong>
+            <span>бровист и lash-мастер</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="booking-section" id="booking">
+        <div class="booking-copy">
+          <p class="eyebrow">Бронирование</p>
+          <h2>Выберите удобное время</h2>
+          <p>После отправки формы заявка сохранится в браузере, а администратор сможет связаться с гостем по указанному телефону.</p>
+          <div class="contacts-mini">
+            <a href="tel:+78452222222">+7 8452 22-22-22</a>
+            <a href="mailto:hello@afrodita-saratov.ru">hello@afrodita-saratov.ru</a>
+          </div>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <label>
+            Имя
+            <input name="name" type="text" autocomplete="name" required placeholder="Ваше имя">
+          </label>
+          <label>
+            Телефон
+            <input name="phone" type="tel" autocomplete="tel" required placeholder="+7 900 000-00-00">
+          </label>
+          <label>
+            Услуга
+            <select name="service" required>
+              <option value="">Выберите услугу</option>
+              <option>Стрижка и укладка</option>
+              <option>Окрашивание</option>
+              <option>Маникюр</option>
+              <option>Брови и ресницы</option>
+              <option>Уход за лицом</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>
+              Дата
+              <input name="date" type="date" required>
+            </label>
+            <label>
+              Время
+              <input name="time" type="time" min="09:00" max="21:00" required>
+            </label>
+          </div>
+          <label>
+            Комментарий
+            <textarea name="message" rows="4" placeholder="Пожелания к мастеру или процедуре"></textarea>
+          </label>
+          <button class="button button--primary" type="submit">Отправить заявку</button>
+          <p class="form-status" id="bookingStatus" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="section contacts" id="contacts">
+        <div>
+          <p class="eyebrow">Контакты</p>
+          <h2>Саратов, ул. Волжская, 18</h2>
+          <p>Ежедневно с 09:00 до 21:00. Парковка рядом, вход с главного фасада.</p>
+        </div>
+        <div class="map-card" aria-label="Карта расположения">
+          <span>Афродита</span>
+          <small>ул. Волжская, 18</small>
+        </div>
+      </section>
+    </main>
+
+    <aside class="support" id="support" aria-label="Онлайн поддержка">
+      <button class="support__toggle" id="supportToggle" type="button" aria-expanded="false" aria-controls="supportPanel">
+        Поддержка
+      </button>
+      <div class="support__panel" id="supportPanel" hidden>
+        <div class="support__header">
+          <strong>Администратор Афродиты</strong>
+          <button type="button" id="supportClose" aria-label="Закрыть поддержку">×</button>
+        </div>
+        <div class="support__messages" id="supportMessages">
+          <p>Здравствуйте! Помогу выбрать услугу, мастера и время записи.</p>
+        </div>
+        <form class="support__form" id="supportForm">
+          <input name="question" type="text" required placeholder="Ваш вопрос">
+          <button type="submit">Отправить</button>
+        </form>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
